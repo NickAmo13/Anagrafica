@@ -65,7 +65,7 @@ services:
     build:
       context: ./Backend
       dockerfile: Dockerfile
-    container_name: anagrafica-BE
+    container_name: anagrafica-be
     ports:
       - "3000:80"
     depends_on:
